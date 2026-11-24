@@ -55,6 +55,7 @@ install -Dm644 src/kontrol/cli/kwinctl/res/overrides.yaml %{buildroot}/usr/share
 %{_bindir}/kwinjs
 %{_bindir}/qkvox
 %{_bindir}/quick-wg
+%{_bindir}/watch-klipper
 
 /usr/share/kwinctl/kwinctl.js
 /usr/share/kwinctl/rules.yaml

@@ -1,6 +1,6 @@
 [project]
 name = "kontrol"
-version = "0.9.4"
+version = "0.9.5"
 description = "A set of tools to configure Plasma 6 (Wayland) in a predictable way"
 requires-python = ">=3.14"
 dependencies = [
@@ -20,6 +20,7 @@ kwinctl        = "kontrol.cli.kwinctl.main:main"
 kwinjs         = "kontrol.cli.kwinctl.kwinjs_eval:main"
 qkvox          = "kontrol.gui.qkvox:main"
 quick-wg       = "kontrol.gui.quick_wg:main"
+watch-klipper  = "kontrol.cli.watch_klipper:main"
 
 [build-system]
 requires = ["hatchling"]
