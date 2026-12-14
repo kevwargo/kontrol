@@ -2,12 +2,12 @@ kmix:
   decrease_volume:
     name: Decrease Volume
     keys:
-      - Meta+Shift+F2
+      - Meta+F2
       - Volume Down
   increase_volume:
     name: Increase Volume
     keys:
-      - Meta+Shift+F3
+      - Meta+F3
       - Volume Up
   mute:
     name: Mute
@@ -17,12 +17,12 @@ kmix:
   decrease_volume_small:
     name: Decrease Volume by 1%
     keys:
-      - Meta+F2
+      - Meta+Shift+F2
       - Shift+Volume Down
   increase_volume_small:
     name: Increase Volume by 1%
     keys:
-      - Meta+F3
+      - Meta+Shift+F3
       - Shift+Volume Up
 kwin:
   Window Above Other Windows:
